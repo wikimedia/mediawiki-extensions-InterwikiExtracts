@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"interwikiextracts-desc": "ٻئے وکیاں توں مواد ولدا ورتو",
+	"interwikiextracts-error": "مواد گھنݨ ویلھے ہک نقص تھی ڳیا",
+	"interwikiextracts-no-api": "متعین وکی کیتے کوئی API اینڈ پوائنٹ متعین کائنی",
+	"interwikiextracts-missing-title": "متعین صفحہ کائنی لبھا",
+	"interwikiextracts-no-such-section": "متعین حصہ کائنی لبھا",
+	"interwikiextracts-invalid-section": "متعین حصہ درست کائنی، اے ہک پورا عدد ہووے"
+}
